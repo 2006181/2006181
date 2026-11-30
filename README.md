@@ -47,7 +47,7 @@ I enjoy developing end-to-end solutions — from data preprocessing and machine 
 - 🤖 **Machine Learning:** Scikit-learn, Regression, Classification, Decision Trees, Random Forest, KNN, Naive Bayes, K-Means, Feature Engineering and Model Evaluation.
 - 🧠 **Deep Learning, Computer Vision & NLP:** PyTorch, CNNs, OpenCV, Haar Cascades, Text Classification, Emotion Detection and Whisper.
 - 🔍 **Generative AI & RAG:** LLMs, Prompt Engineering, Embeddings, Hugging Face Embeddings, FAISS, ChromaDB, Groq, Mistral AI and Pydantic.
-- 🔗 **Agentic AI:** AI Agents, Agentic Workflows, LangChain, LangGraph, Tool Calling, Function Calling, API Integration, Human-in-the-Loop, Agent Orchestration and Agent Debugging.
+- 🔗 **Agentic AI:** AI Agents, Agentic Workflows, LangChain, LangGraph, Tool Calling, Function Calling, API Integration, Human-in-the-Loop, Agent Orchestration,         Agent Debugging, Model Context Protocol (MCP), FastMCP and MCP Client–Server Development.
 - ⚙️ **Automation & Backend:** n8n, Python, FastAPI, Streamlit, REST APIs, Webhooks and Docker.
 - 📊 **Data Analysis:** NumPy, Pandas, Matplotlib, Seaborn and Exploratory Data Analysis.
 
@@ -148,6 +148,9 @@ I enjoy developing end-to-end solutions — from data preprocessing and machine 
   <img src="https://img.shields.io/badge/Human--in--the--Loop-6C47FF?style=for-the-badge" alt="Human in the Loop" />
   <img src="https://img.shields.io/badge/Agent_Orchestration-2563EB?style=for-the-badge" alt="Agent Orchestration" />
   <img src="https://img.shields.io/badge/Agent_Debugging-7952B3?style=for-the-badge" alt="Agent Debugging" />
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge" alt="Model Context Protocol (MCP)" />
+  <img src="https://img.shields.io/badge/FastMCP-2563EB?style=for-the-badge" alt="FastMCP" />
+  <img src="https://img.shields.io/badge/MCP_Servers_%26_Clients-6C47FF?style=for-the-badge" alt="MCP Servers and Clients" />
   <img src="https://img.shields.io/badge/Webhooks-FF6F00?style=for-the-badge" alt="Webhooks" />
 </p>
 
@@ -253,7 +256,7 @@ A RAG-based college assistant that retrieves relevant information from college d
 | **Performance** | Semantic search with FAISS vector similarity and fast response generation with Groq |
 | **Security** | API keys managed through environment variables and secrets |
 | **Impact** | Gives students quick, document-grounded answers to college information queries |
-| **Live Demo** | [Launch App](https://github.com/2006181/ABESIT-College-Assistant-AI-powered-chatbot-using-LangGraph-and-RAG..git) |
+| **Live Demo** | [Launch App](https://t9khn87fzvxofhyhdwvgkv.streamlit.app/) |
 | **Repository** | [View on GitHub](https://github.com/2006181/ABESIT-College-Assistant-AI-powered-chatbot-using-LangGraph-and-RAG..git) |
 
 ### Engineering Perspective
